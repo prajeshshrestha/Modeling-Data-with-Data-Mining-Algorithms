@@ -1,0 +1,27 @@
+-- yesma loss function 3D ma masta plot vako xa
+https://www.kaggle.com/code/christianwittmann/visualizing-gradient-descent-in-3d
+
+-- yesma regressin problem ko lagi use vako xa
+https://github.com/theopfr/gradient-descent-visualization/tree/master
+
+-- 1D, 2D and 3D sabb xa .. but 3D naramro
+https://github.com/ayoyu/GradientDescentVisualisation/tree/master
+
+-- hello from the other side
+https://stackoverflow.com/questions/64241837/use-python-open-cv-for-segmenting-newspaper-article
+
+-- hello from the other side
+https://github.com/vipul-sharma20/sharingan
+
+
+
+khazana 
+https://github.com/msminhas93/GradientDescentTutorial
+https://expoundai.wordpress.com/2019/05/04/gradient-descent-optimization-part-2/
+
+https://core-robotics.gatech.edu/2020/06/17/bootcamp-summer-2020-week-1-gradient-descent/
+
+
+noice blog
+
+https://www.baeldung.com/cs/gradient-stochastic-and-mini-batch

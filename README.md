@@ -22,4 +22,8 @@
 - **Dataset:** Explored the MNIST dataset.
 - **Algorithm:** Developed an Artificial Neural Network (ANN) from scratch for digit recognition.
 
+### E) Gradient Descent - [Error Surface Visualization](Error%20Surface%20Visualization/)
+- **Dataset:** Explored the sklearn moons dataset for clustering.
+- **Algorithm:**  Compared different gradient descent variants and analyzed how learning rate, starting position, and momentum affect convergence.
+
 <b><i>For detailed insights and results, refer to the respective IEEE formatted papers presented within each project.</i><b>
